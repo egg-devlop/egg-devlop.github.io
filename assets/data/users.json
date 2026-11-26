@@ -1,5 +1,14 @@
 [
   {
+    "username": "eggmama@mama.com",
+    "passwordHash": "d8127b48c1c84b0304dc13dc12cb5085c734211396928064c5e40a9347a04344",
+    "displayName": "mama",
+    "role": "member",
+    "bio": "",
+    "createdAt": "2026-10-30",
+    "registered": true
+  },
+  {
     "username": "eggdevlop@163.com",
     "passwordHash": "b59a49d644208d7d6bb77eafd1ddaa23127a5c637f8f02b0ecdfe95beb6d97ec",
     "displayName": "蛋站长",
@@ -7,8 +16,8 @@
     "bio": "负责写文章、整理资源，偶尔孵蛋。",
     "createdAt": "2026-01-01",
     "tokenCipher": {
-      "iv": "SI4qoGyKQLVcEws3",
-      "data": "JdtOCxSnQz5PE5HloTIhkDEy1TYfmW4IacwiRefU9UO6Jpx2WpO3vgYmDY74DebATPcDznqHZ8c="
+      "iv": "6uKxaT1ARCJJRRPx",
+      "data": "2Oxywv2pf7bnDtxbgDYjneHrQQLwmPKTXArR7svuJqL9x3nNC2Bh1+c+yXQW7mkP9nPjVHK48wE="
     }
   }
 ]
